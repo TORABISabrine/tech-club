@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tech Club — apprendre, créer et partager autour du numérique.">
+  <title>Tech Club | Learn. Build. Share.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home"><span class="logo-mark">T</span> TECH CLUB</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">À propos</a>
+      <a href="#domains">Domaines</a>
+      <a href="#projects">Projets</a>
+      <a href="#events">Événements</a>
+      <a class="nav-cta" href="#contact">Nous rejoindre ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> STUDENT TECHNOLOGY COMMUNITY</p>
+        <h1>Learn. Build.<br><span>Shape the future.</span></h1>
+        <p class="hero-copy">Un espace pour les esprits curieux. Explore le code, découvre l'intelligence artificielle et transforme tes idées en projets concrets.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explorer nos projets <span>↗</span></a>
+          <a class="button secondary" href="#about">Découvrir le club</a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> Curiosité · Créativité · Collaboration</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration abstraite technologique">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core"><span>✳</span><small>CREATE<br>WHAT'S NEXT</small></div>
+        <div class="float-card card-code"><span class="mini-icon">&lt;/&gt;</span><div><b>CODE</b><small>Build ideas</small></div></div>
+        <div class="float-card card-ai"><span class="mini-icon">✧</span><div><b>AI</b><small>Think smarter</small></div></div>
+        <div class="float-card card-team"><span class="mini-icon">◎</span><div><b>TEAM</b><small>Grow together</small></div></div>
+        <div class="visual-caption">IDEAS INTO IMPACT <span>✦</span></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><span>SCROLL TO EXPLORE ↓</span><span>EST. 2026</span></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-kicker">01 — WHO WE ARE</div>
+      <div class="intro-grid">
+        <h2>More than a club.<br><span>A place to create.</span></h2>
+        <div><p class="large-copy">Nous réunissons des étudiants passionnés par la technologie pour apprendre ensemble, expérimenter et construire des solutions utiles.</p><p class="muted">Pas besoin d'être expert pour commencer. Il suffit d'avoir envie d'apprendre et de passer de l'idée à l'action.</p></div>
+      </div>
+      <div class="stats">
+        <div><strong>03</strong><span>DOMAINES CLÉS</span></div>
+        <div><strong>∞</strong><span>IDÉES À EXPLORER</span></div>
+        <div><strong>01</strong><span>COMMUNAUTÉ</span></div>
+      </div>
+    </section>
+
+    <section class="domains section" id="domains">
+      <div class="section-kicker">02 — WHAT WE EXPLORE</div>
+      <div class="section-heading"><h2>Curiosity has<br><span>many directions.</span></h2><p>Découvre les domaines qui nous inspirent et choisis ton prochain terrain d'exploration.</p></div>
+      <div class="domain-grid">
+        <article class="domain-card"><div class="domain-top"><span>01 / WEB</span><span class="domain-symbol">⌘</span></div><h3>Web Development</h3><p>Des interfaces intuitives aux applications web, donne vie à tes idées.</p><div class="tags"><span>HTML & CSS</span><span>JavaScript</span><span>UI / UX</span></div></article>
+        <article class="domain-card featured"><div class="domain-top"><span>02 / AI</span><span class="domain-symbol">✳</span></div><h3>Artificial Intelligence</h3><p>Explore les données, entraîne des modèles et imagine de nouvelles possibilités.</p><div class="tags"><span>Machine Learning</span><span>Data</span><span>Python</span></div></article>
+        <article class="domain-card"><div class="domain-top"><span>03 / CYBER</span><span class="domain-symbol">⌑</span></div><h3>Cybersecurity</h3><p>Comprends les menaces et apprends à concevoir des systèmes plus sûrs.</p><div class="tags"><span>Networking</span><span>Security</span><span>Linux</span></div></article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-kicker">03 — MADE BY THE COMMUNITY</div>
+      <div class="section-heading"><h2>Small ideas.<br><span>Real experiments.</span></h2><p>Quelques exemples de projets que les membres peuvent imaginer et réaliser ensemble.</p></div>
+      <div class="filters" role="group" aria-label="Filtrer les projets">
+        <button class="filter active" data-filter="all">Tous</button><button class="filter" data-filter="web">Web</button><button class="filter" data-filter="ai">IA & Data</button><button class="filter" data-filter="cyber">Cyber</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card" data-category="web"><div class="project-art art-one"><span>01</span><b>PIXEL<br>STUDIO</b><i>↗</i></div><div class="project-meta"><div><h3>Campus Hub</h3><p>WEB DEVELOPMENT</p></div><span>↗</span></div></article>
+        <article class="project-card" data-category="ai"><div class="project-art art-two"><span>02</span><b>DATA<br>INSIGHT</b><i>↗</i></div><div class="project-meta"><div><h3>Smart Insights</h3><p>AI & DATA</p></div><span>↗</span></div></article>
+        <article class="project-card" data-category="cyber"><div class="project-art art-three"><span>03</span><b>SECURE<br>BY DESIGN</b><i>↗</i></div><div class="project-meta"><div><h3>Cyber Quest</h3><p>CYBERSECURITY</p></div><span>↗</span></div></article>
+      </div>
+      <p class="filter-message" id="filterMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="events section" id="events">
+      <div class="section-kicker">04 — COME BUILD WITH US</div>
+      <div class="event-panel"><div><p class="eyebrow">UPCOMING EXPERIENCE</p><h2>Make your next<br><span>move count.</span></h2><p>Ateliers pratiques, sessions de découverte et challenges en équipe : chaque rencontre est une occasion de progresser.</p><a class="button primary" href="#contact">Participer à une activité ↗</a></div><div class="event-stamp"><span>LEARN</span><b>+</b><span>BUILD</span><b>+</b><span>SHARE</span></div></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-kicker">05 — YOUR TURN</div>
+      <div class="contact-grid"><div><h2>Have an idea?<br><span>Let's talk.</span></h2><p class="muted">Tu souhaites rejoindre le club, proposer un atelier ou simplement en savoir plus ? Écris-nous.</p><a class="email-link" href="mailto:hello@techclub.example">hello@techclub.example ↗</a></div>
+      <form id="contactForm"><label for="name">Ton nom</label><input id="name" name="name" placeholder="Ex. Alex" required><label for="email">Ton e-mail</label><input id="email" name="email" type="email" placeholder="alex@email.com" required><label for="message">Ton message</label><textarea id="message" name="message" rows="4" placeholder="Parlons de ton idée..." required></textarea><button class="button primary" type="submit">Envoyer le message ↗</button><p id="formMessage" class="form-message" aria-live="polite"></p></form></div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home"><span class="logo-mark">T</span> TECH CLUB</a><span>LEARN. BUILD. SHARE.</span><span>© <span id="year"></span> — MADE WITH CURIOSITY.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
